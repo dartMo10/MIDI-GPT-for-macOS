@@ -2,6 +2,12 @@
 
 A macOS composer's aid that uses Metacreation Lab's MIDI-GPT to generate editable MIDI melodies from chord progressions and chord progressions from melodies. Composers select and develop the ideas in their own music.
 
+**[Download the latest Mac app](https://github.com/dartMo10/MIDI-GPT-for-macOS/releases/latest)** · [All releases](RELEASES.md)
+
+## Acknowledgements
+
+This app depends on the MIDI-GPT model and code developed by Metacreation Lab for Creative AI at Simon Fraser University. Thank you to Philippe Pasquier and the MIDI-GPT team for creating and sharing the foundational work that makes this project possible. Explore [MIDI-GPT on GitHub](https://github.com/Metacreation-Lab/MIDI-GPT) and [the model and its terms](https://huggingface.co/Metacreation/MIDI-GPT).
+
 ## Download and requirements
 
 Download v0.2.1 from [Releases](https://github.com/dartMo10/MIDI-GPT-for-macOS/releases). The app has been tested on Apple Silicon. It targets macOS 14 or later. A separate Mac and the minimum macOS version have not been verified.
