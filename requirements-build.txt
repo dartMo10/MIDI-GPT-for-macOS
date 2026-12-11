@@ -1,0 +1,9 @@
+# MIDI-GPT/runtime packages are initially copied read-only from the proven
+# installation into a new project environment by scripts/prepare_runtime.py.
+# These tools are installed only into that isolated environment.
+mido==1.3.3
+pyinstaller==6.22.3
+# The installed newer FastAPI/OTel pairing fails before requests reach core.
+# Pin the desktop service to this compatible pre-telemetry API surface.
+fastapi==0.115.12
+starlette==0.46.2
